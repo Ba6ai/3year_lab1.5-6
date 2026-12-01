@@ -105,7 +105,15 @@ int main()
             thread_data[i].length = k;
         }
 
-        hThreads[i] = CreateThread(NULL, 0, ProcessBlock, &thread_data[i], 0, NULL);
+        hThreads[i] = CreateThread(
+            NULL, 
+            0, 
+            ProcessBlock, 
+            &thread_data[i], 
+
+            0, 
+            NULL
+        );
     }
 
     // Ожидаем завершения шифрования
