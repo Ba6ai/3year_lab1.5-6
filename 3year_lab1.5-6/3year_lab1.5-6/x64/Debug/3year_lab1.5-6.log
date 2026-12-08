@@ -1,5 +1,5 @@
 ﻿  3year_lab1.5-6.cpp
-C:\Users\elise\OneDrive\УНИК\3Курс\ЗОС\3year_lab1.5-6\3year_lab1.5-6\3year_lab1.5-6.cpp(80,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
-C:\Users\elise\OneDrive\УНИК\3Курс\ЗОС\3year_lab1.5-6\3year_lab1.5-6\3year_lab1.5-6.cpp(81,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
-C:\Users\elise\OneDrive\УНИК\3Курс\ЗОС\3year_lab1.5-6\3year_lab1.5-6\3year_lab1.5-6.cpp(132,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
-  3year_lab1.5-6.vcxproj -> C:\Users\elise\OneDrive\УНИК\3Курс\ЗОС\3year_lab1.5-6\3year_lab1.5-6\x64\Debug\3year_lab1.5-6.exe
+D:\3Курс\3year_lab1.5-6\3year_lab1.5-6\3year_lab1.5-6.cpp(80,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\3Курс\3year_lab1.5-6\3year_lab1.5-6\3year_lab1.5-6.cpp(81,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\3Курс\3year_lab1.5-6\3year_lab1.5-6\3year_lab1.5-6.cpp(140,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  3year_lab1.5-6.vcxproj -> D:\3Курс\3year_lab1.5-6\3year_lab1.5-6\x64\Debug\3year_lab1.5-6.exe
